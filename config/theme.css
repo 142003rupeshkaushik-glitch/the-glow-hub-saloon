@@ -1,0 +1,70 @@
+/* ==========================================================================
+   THE GLOW HUB — THEME TOKENS
+   Change brand colours, fonts and global rhythm here. Every colour used on
+   the site is derived from these variables (style.css never hard-codes hex).
+   ========================================================================== */
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/cormorant-garamond-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/cormorant-garamond-latin-wght-italic.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manrope";
+  src: url("../assets/fonts/manrope-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Italiana";
+  src: url("../assets/fonts/italiana-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---- Official brand palette (do not alter without client approval) ---- */
+  --c-burgundy: #703B4B;   /* Deep Burgundy Mauve */
+  --c-rose:     #A76071;   /* Dusty Rose */
+  --c-blush:    #DEAEAF;   /* Soft Blush Pink */
+  --c-ivory:    #F8EEE6;   /* Warm Ivory */
+  --c-plum:     #38242B;   /* Dark Plum — primary text */
+  --c-light:    #F8EEE6;   /* Light text */
+
+  /* ---- Derived tints (palette colours with transparency only) ---- */
+  --c-burgundy-90: rgb(112 59 75 / 0.94);
+  --c-plum-60: rgb(56 36 43 / 0.62);
+  --c-plum-15: rgb(56 36 43 / 0.14);
+  --c-ivory-70: rgb(248 238 230 / 0.72);
+  --c-ivory-40: rgb(248 238 230 / 0.4);
+  --c-ivory-15: rgb(248 238 230 / 0.16);
+  --c-rose-40: rgb(167 96 113 / 0.4);
+
+  /* ---- Typography ---- */
+  --f-display: "Cormorant Garamond", "Times New Roman", Georgia, serif;
+  --f-body: "Manrope", "Helvetica Neue", Arial, sans-serif;
+  --f-mark: "Italiana", "Cormorant Garamond", Georgia, serif;
+  --f-hindi: "Noto Sans Devanagari", "Mangal", "Kohinoor Devanagari", sans-serif;
+
+  /* ---- Rhythm ---- */
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --section-y: clamp(5.5rem, 12vw, 11rem);
+  --max-w: 1480px;
+  --radius-arch: 999px 999px 0 0;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur: 0.6s;
+}

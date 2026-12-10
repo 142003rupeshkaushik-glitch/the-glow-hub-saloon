@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace your-domain.com with the final domain
+Sitemap: https://your-domain.com/sitemap.xml
