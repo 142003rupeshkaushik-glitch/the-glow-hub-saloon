@@ -303,12 +303,6 @@
       onEnter: function (batch) { gsap.to(batch, { opacity: 1, y: 0, duration: 1, ease: "power3.out", stagger: 0.08 }); }
     });
 
-    // Transformation word drift
-    gsap.fromTo(".transform__bigword span", { xPercent: 5 }, {
-      xPercent: -35, ease: "none",
-      scrollTrigger: { trigger: ".transform", start: "top bottom", end: "bottom top", scrub: true }
-    });
-
     // Reviews number count-up
     var count = $("[data-count]");
     if (count) {
@@ -362,7 +356,7 @@
     cuts: {
       num: "02", title: "Hair Cuts", img: "svc-cuts",
       alt: "Barber giving a man a precise haircut",
-      lead: "From sharp, classic grooming to soft, contemporary shapes, every cut is tailored to your features, your hair and the way you live — for everyone who walks through our doors.",
+      lead: "From sharp, classic grooming to soft, contemporary shapes, every cut is tailored to your features, your hair and the way you live. For everyone who walks through our doors.",
       list: ["Cuts for every gender and hair type", "Shaped around your features and lifestyle", "Classic, modern and statement looks", "Finished and styled before you leave"]
     },
     styling: {
@@ -374,14 +368,14 @@
     colour: {
       num: "04", title: "Hair Colouring", img: "svc-colour",
       alt: "Woman with long, lavender-toned coloured hair",
-      lead: "Vibrant statement shades, soft natural dimension or a subtle refresh — colour chosen to complement your skin tone, your features and your personality.",
+      lead: "Vibrant statement shades, soft natural dimension or a subtle refresh. Colour chosen to complement your skin tone, your features and your personality.",
       list: ["Shades selected to complement you", "From subtle tones to vibrant expression", "Colour that reflects your personality", "Ask us how to care for coloured hair"]
     },
     transformations: {
       num: "05", title: "Hair Transformations", img: "svc-transform",
       alt: "Stylist setting hair in rollers for a new look",
       lead: "Ready for a new chapter? A hair transformation brings cut, colour and styling together into a considered new look that still feels entirely like you.",
-      list: ["Begins with a conversation about your vision", "Cut, colour and styling planned together", "Bold changes or refined evolutions", "A finish that feels confident — and you"]
+      list: ["Begins with a conversation about your vision", "Cut, colour and styling planned together", "Bold changes or refined evolutions", "A finish that feels confident, and like you"]
     },
     nails: {
       num: "06", title: "Nail Art", img: "svc-nails",
@@ -404,7 +398,7 @@
     var img = $("[data-modal-img]", modal);
     img.src = imgPath(s.img, 1600);
     img.alt = s.alt;
-    $("[data-modal-num]", modal).textContent = s.num + " — Service";
+    $("[data-modal-num]", modal).textContent = "Our services";
     $("[data-modal-title]", modal).textContent = s.title;
     $("[data-modal-lead]", modal).textContent = s.lead;
     $("[data-modal-list]", modal).innerHTML = s.list.map(function (li) { var d = document.createElement("li"); d.textContent = li; return d.outerHTML; }).join("");
@@ -514,7 +508,7 @@
     lbImg.alt = img.alt;
     if (lbImg.complete) lbImg.classList.add("is-loaded");
     $("[data-lb-cat]", lb).textContent = items[lbIndex].querySelector(".tile__cap").textContent;
-    $("[data-lb-count]", lb).textContent = String(lbIndex + 1).padStart(2, "0") + " / " + String(items.length).padStart(2, "0");
+    $("[data-lb-count]", lb).textContent = (lbIndex + 1) + " of " + items.length;
   }
   function openLb(i) {
     lbFocus = document.activeElement;

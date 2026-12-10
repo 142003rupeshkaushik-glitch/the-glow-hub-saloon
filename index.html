@@ -102,6 +102,7 @@
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
     <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
     <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10Z" fill="currentColor"/></symbol>
   </svg>
 
@@ -128,7 +129,7 @@
   <!-- ============================ NAVIGATION ============================ -->
   <header class="nav" data-nav>
     <div class="nav__inner">
-      <a class="wordmark" href="#home" aria-label="The Glow Hub — home">
+      <a class="wordmark" href="#home" aria-label="The Glow Hub home">
         <span class="wordmark__the">The</span>
         <span class="wordmark__main">Glow Hub</span>
         <span class="wordmark__sub">Luxury Unisex Salon</span>
@@ -161,12 +162,12 @@
     <div class="menu__bg" aria-hidden="true"></div>
     <nav class="menu__inner" aria-label="Mobile">
       <ol class="menu__list">
-        <li><a href="#home" data-menu-link><span class="menu__num">01</span><span class="menu__txt">Home</span></a></li>
-        <li><a href="#about" data-menu-link><span class="menu__num">02</span><span class="menu__txt">About</span></a></li>
-        <li><a href="#services" data-menu-link><span class="menu__num">03</span><span class="menu__txt">Services</span></a></li>
-        <li><a href="#gallery" data-menu-link><span class="menu__num">04</span><span class="menu__txt">Gallery</span></a></li>
-        <li><a href="#experience" data-menu-link><span class="menu__num">05</span><span class="menu__txt">Experience</span></a></li>
-        <li><a href="#contact" data-menu-link><span class="menu__num">06</span><span class="menu__txt">Contact</span></a></li>
+        <li><a href="#home" data-menu-link><span class="menu__txt">Home</span></a></li>
+        <li><a href="#about" data-menu-link><span class="menu__txt">About</span></a></li>
+        <li><a href="#services" data-menu-link><span class="menu__txt">Services</span></a></li>
+        <li><a href="#gallery" data-menu-link><span class="menu__txt">Gallery</span></a></li>
+        <li><a href="#experience" data-menu-link><span class="menu__txt">Experience</span></a></li>
+        <li><a href="#contact" data-menu-link><span class="menu__txt">Contact</span></a></li>
       </ol>
       <div class="menu__foot">
         <a class="btn btn--light" href="https://wa.me/917042807643?text=Hello%20The%20Glow%20Hub!%20I%20would%20like%20to%20book%20an%20appointment.%20Please%20share%20your%20available%20slots%20and%20service%20details." target="_blank" rel="noopener" data-wa>
@@ -198,13 +199,13 @@
             <defs><path id="circlePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
             <text><textPath href="#circlePath" textLength="482" lengthAdjust="spacing">BOOK YOUR GLOW • THE GLOW HUB • JANAKPURI • </textPath></text>
           </svg>
-          <svg class="badge-rotor__icon" aria-hidden="true"><use href="#i-sparkle"/></svg>
+          <svg class="badge-rotor__icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
         </a>
       </div>
 
       <div class="hero__content">
         <p class="eyebrow hero__eyebrow" data-hero-fade>
-          <span class="eyebrow__line"></span> Luxury Unisex Salon · Janakpuri, New Delhi
+          Luxury unisex salon in Janakpuri, New Delhi
         </p>
         <h1 class="hero__title" id="hero-title">
           <span class="line"><span class="line__inner">Your Beauty.</span></span>
@@ -242,12 +243,12 @@
       <div class="marquee marquee--rose" data-marquee data-speed="48">
         <div class="marquee__track" aria-hidden="true">
           <div class="marquee__group">
-            <span>Hair</span><svg class="marquee__sep"><use href="#i-sparkle"/></svg>
-            <span>Beauty</span><svg class="marquee__sep"><use href="#i-sparkle"/></svg>
-            <span><em>Confidence</em></span><svg class="marquee__sep"><use href="#i-sparkle"/></svg>
-            <span>Artistry</span><svg class="marquee__sep"><use href="#i-sparkle"/></svg>
-            <span><em>Transformation</em></span><svg class="marquee__sep"><use href="#i-sparkle"/></svg>
-            <span>The Glow Hub</span><svg class="marquee__sep"><use href="#i-sparkle"/></svg>
+            <span>Hair</span><i class="marquee__dot" aria-hidden="true"></i>
+            <span>Beauty</span><i class="marquee__dot" aria-hidden="true"></i>
+            <span><em>Confidence</em></span><i class="marquee__dot" aria-hidden="true"></i>
+            <span>Artistry</span><i class="marquee__dot" aria-hidden="true"></i>
+            <span><em>Transformation</em></span><i class="marquee__dot" aria-hidden="true"></i>
+            <span>The Glow Hub</span><i class="marquee__dot" aria-hidden="true"></i>
           </div>
         </div>
       </div>
@@ -264,7 +265,7 @@
     <section class="intro section" id="about" aria-labelledby="intro-title">
       <div class="container intro__grid">
         <div class="intro__head">
-          <p class="eyebrow eyebrow--dark" data-reveal><span class="eyebrow__line"></span> 01 — The Glow Hub</p>
+          <p class="eyebrow eyebrow--dark" data-reveal>About us</p>
           <h2 class="display intro__title" id="intro-title" data-split>
             <span class="line"><span class="line__inner">Beauty is</span></span>
             <span class="line"><span class="line__inner">an <em>experience.</em></span></span>
@@ -294,7 +295,7 @@
           </p>
           <ul class="intro__facts" data-reveal>
             <li><span class="intro__fact-num" data-rating>4.8</span><span>Google rating<br>out of 5</span></li>
-            <li><span class="intro__fact-num">06</span><span>Signature<br>services</span></li>
+            <li><span class="intro__fact-num">Six</span><span>Signature<br>services</span></li>
             <li><span class="intro__fact-num"><em>For all</em></span><span>A truly<br>unisex salon</span></li>
           </ul>
           <a class="link-arrow" href="#services" data-scroll data-reveal>
@@ -308,11 +309,10 @@
     <section class="services section" id="services" aria-labelledby="services-title">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow eyebrow--dark" data-reveal><span class="eyebrow__line"></span> 02 — Our Services</p>
+          <p class="eyebrow eyebrow--dark" data-reveal>What we do</p>
           <h2 class="display" id="services-title" data-split>
             <span class="line"><span class="line__inner">Crafted for</span></span>
-            <span class="line line--indent"><span class="line__inner"><em>every</em></span></span>
-            <span class="line"><span class="line__inner">signature.</span></span>
+            <span class="line"><span class="line__inner"><em>every</em> signature.</span></span>
           </h2>
           <p class="section-head__copy" data-reveal>Six disciplines, one philosophy: beauty that feels unmistakably yours. Select a service to discover more.</p>
         </header>
@@ -321,10 +321,9 @@
           <li class="svc" data-service="treatments">
             <button class="svc__btn" type="button" aria-haspopup="dialog" data-open-service="treatments">
               <span class="svc__media"><img data-img="svc-treatments" src="assets/images/svc-treatments-800.webp" srcset="assets/images/svc-treatments-800.webp 800w, assets/images/svc-treatments-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 31vw" width="800" height="533" loading="lazy" decoding="async" alt="Hair being washed and treated at a salon basin"></span>
-              <span class="svc__num">01</span>
               <span class="svc__body">
                 <span class="svc__title">Hair Treatments</span>
-                <span class="svc__desc">Personalised care rituals that restore softness, shine and strength — tailored to your hair.</span>
+                <span class="svc__desc">Personalised care rituals that restore softness, shine and strength, tailored to your hair.</span>
                 <span class="svc__more">Explore <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
               </span>
             </button>
@@ -332,10 +331,9 @@
           <li class="svc" data-service="cuts">
             <button class="svc__btn" type="button" aria-haspopup="dialog" data-open-service="cuts">
               <span class="svc__media"><img data-img="svc-cuts" src="assets/images/svc-cuts-800.webp" srcset="assets/images/svc-cuts-800.webp 800w, assets/images/svc-cuts-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 31vw" width="800" height="1000" loading="lazy" decoding="async" alt="Barber giving a man a precise haircut with scissors and comb"></span>
-              <span class="svc__num">02</span>
               <span class="svc__body">
                 <span class="svc__title">Hair Cuts</span>
-                <span class="svc__desc">Precision cuts for every person and every style — from sharp grooming to soft, modern shapes.</span>
+                <span class="svc__desc">Precision cuts for every person and every style, from sharp grooming to soft, modern shapes.</span>
                 <span class="svc__more">Explore <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
               </span>
             </button>
@@ -343,7 +341,6 @@
           <li class="svc" data-service="styling">
             <button class="svc__btn" type="button" aria-haspopup="dialog" data-open-service="styling">
               <span class="svc__media"><img data-img="svc-styling" src="assets/images/svc-styling-800.webp" srcset="assets/images/svc-styling-800.webp 800w, assets/images/svc-styling-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 31vw" width="800" height="534" loading="lazy" decoding="async" alt="Stylist blow-drying a client's hair with a round brush"></span>
-              <span class="svc__num">03</span>
               <span class="svc__body">
                 <span class="svc__title">Hair Styling</span>
                 <span class="svc__desc">Blow-dries, waves and occasion styling with movement, polish and presence.</span>
@@ -354,10 +351,9 @@
           <li class="svc" data-service="colour">
             <button class="svc__btn" type="button" aria-haspopup="dialog" data-open-service="colour">
               <span class="svc__media"><img data-img="svc-colour" src="assets/images/svc-colour-800.webp" srcset="assets/images/svc-colour-800.webp 800w, assets/images/svc-colour-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 31vw" width="800" height="1200" loading="lazy" decoding="async" alt="Woman with long, wavy lavender-toned coloured hair"></span>
-              <span class="svc__num">04</span>
               <span class="svc__body">
                 <span class="svc__title">Hair Colouring</span>
-                <span class="svc__desc">Vibrant colour, soft dimension or a subtle refresh — shades chosen to complement you.</span>
+                <span class="svc__desc">Vibrant colour, soft dimension or a subtle refresh, with shades chosen to complement you.</span>
                 <span class="svc__more">Explore <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
               </span>
             </button>
@@ -365,7 +361,6 @@
           <li class="svc" data-service="transformations">
             <button class="svc__btn" type="button" aria-haspopup="dialog" data-open-service="transformations">
               <span class="svc__media"><img data-img="svc-transform" src="assets/images/svc-transform-800.webp" srcset="assets/images/svc-transform-800.webp 800w, assets/images/svc-transform-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 31vw" width="800" height="533" loading="lazy" decoding="async" alt="Stylist setting hair in rollers for a voluminous new look"></span>
-              <span class="svc__num">05</span>
               <span class="svc__body">
                 <span class="svc__title">Hair Transformations</span>
                 <span class="svc__desc">Ready for something new? A considered change of cut, colour and style.</span>
@@ -376,10 +371,9 @@
           <li class="svc" data-service="nails">
             <button class="svc__btn" type="button" aria-haspopup="dialog" data-open-service="nails">
               <span class="svc__media"><img data-img="svc-nails" src="assets/images/svc-nails-800.webp" srcset="assets/images/svc-nails-800.webp 800w, assets/images/svc-nails-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 31vw" width="800" height="1200" loading="lazy" decoding="async" alt="Hand with glossy dark nail art and gold detailing"></span>
-              <span class="svc__num">06</span>
               <span class="svc__body">
                 <span class="svc__title">Nail Art</span>
-                <span class="svc__desc">Intricate, expressive nail art — from minimal detail to statement design.</span>
+                <span class="svc__desc">Intricate, expressive nail art, from minimal detail to statement design.</span>
                 <span class="svc__more">Explore <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
               </span>
             </button>
@@ -420,10 +414,9 @@
     <!-- ========================= TRANSFORMATION ========================= -->
     <section class="transform section" aria-labelledby="transform-title">
       <div class="grain" aria-hidden="true"></div>
-      <div class="transform__bigword" aria-hidden="true"><span>Transform</span></div>
       <div class="container transform__grid">
         <div class="transform__copy">
-          <p class="eyebrow" data-reveal><span class="eyebrow__line"></span> 03 — Hair Transformations</p>
+          <p class="eyebrow" data-reveal>Hair transformations</p>
           <h2 class="display display--light" id="transform-title" data-split>
             <span class="line"><span class="line__inner">The art of</span></span>
             <span class="line"><span class="line__inner"><em>becoming</em></span></span>
@@ -452,7 +445,7 @@
             </div>
             <input class="compare__range" type="range" min="0" max="100" value="50" step="0.5" aria-label="Before and after comparison position" data-compare-range>
           </div>
-          <p class="compare__note" data-compare-note>Illustrative concept only — not a client result. Authorised Glow Hub transformations will be featured here.</p>
+          <p class="compare__note" data-compare-note>Illustrative concept only, not a client result. Authorised Glow Hub transformations will be featured here.</p>
         </div>
       </div>
     </section>
@@ -462,7 +455,7 @@
       <div class="container">
         <header class="section-head section-head--split">
           <div>
-            <p class="eyebrow eyebrow--dark" data-reveal><span class="eyebrow__line"></span> 04 — Gallery</p>
+            <p class="eyebrow eyebrow--dark" data-reveal>Our gallery</p>
             <h2 class="display" id="gallery-title" data-split>
               <span class="line"><span class="line__inner">A study in</span></span>
               <span class="line"><span class="line__inner"><em>glow.</em></span></span>
@@ -514,7 +507,7 @@
     <section class="why section" id="experience" aria-labelledby="why-title">
       <div class="why__panel">
         <div class="why__sticky">
-          <p class="eyebrow" data-reveal><span class="eyebrow__line"></span> 05 — The Experience</p>
+          <p class="eyebrow" data-reveal>Why guests choose us</p>
           <h2 class="why__title" id="why-title" data-split>
             <span class="line"><span class="line__inner">Your style.</span></span>
             <span class="line"><span class="line__inner">Your moment.</span></span>
@@ -528,28 +521,24 @@
 
       <ol class="why__list">
         <li class="why__item" data-reveal>
-          <span class="why__num">i.</span>
           <div>
             <h3 class="why__h">Personalised Beauty Experience</h3>
             <p>Every visit begins with you: your features, your lifestyle and the look you have in mind. Nothing is one-size-fits-all.</p>
           </div>
         </li>
         <li class="why__item" data-reveal>
-          <span class="why__num">ii.</span>
           <div>
             <h3 class="why__h">Professional Hair Artistry</h3>
             <p>Thoughtful cutting, colour and styling technique, applied with a creative eye to bring out the best in your hair.</p>
           </div>
         </li>
         <li class="why__item" data-reveal>
-          <span class="why__num">iii.</span>
           <div>
             <h3 class="why__h">Attention to Every Detail</h3>
             <p>From the finishing touches of a style to the finest line of nail art, the small things are given the care they deserve.</p>
           </div>
         </li>
         <li class="why__item" data-reveal>
-          <span class="why__num">iv.</span>
           <div>
             <h3 class="why__h">A Space Designed Around You</h3>
             <p>A welcoming, unisex salon in Janakpuri where everyone can relax, unwind and leave feeling like their most confident self.</p>
@@ -565,12 +554,12 @@
     <section class="reviews section" aria-labelledby="reviews-title">
       <div class="reviews__ticker" aria-hidden="true" data-marquee data-speed="60">
         <div class="marquee__track">
-          <div class="marquee__group"><span>Rated 4.8 on Google</span><i>✦</i><span>Rated 4.8 on Google</span><i>✦</i><span>Rated 4.8 on Google</span><i>✦</i></div>
+          <div class="marquee__group"><span>Rated 4.8 on Google</span><i>•</i><span>Rated 4.8 on Google</span><i>•</i><span>Rated 4.8 on Google</span><i>•</i></div>
         </div>
       </div>
       <div class="container reviews__grid">
         <div class="reviews__score" data-reveal>
-          <p class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span> 06 — Guest Love</p>
+          <p class="eyebrow eyebrow--dark">What guests say</p>
           <p class="reviews__big"><span data-rating data-count>4.8</span><small>/5</small></p>
           <p class="stars stars--lg" role="img" aria-label="Rated 4.8 out of 5 stars">
             <svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><span class="star-part" aria-hidden="true"><svg class="star-part__bg"><use href="#i-star"/></svg><span class="star-part__fg"><svg><use href="#i-star"/></svg></span></span>
@@ -606,7 +595,7 @@
       </div>
       <div class="grain" aria-hidden="true"></div>
       <div class="container booking__inner">
-        <p class="eyebrow" data-reveal><span class="eyebrow__line"></span> Appointments</p>
+        <p class="eyebrow" data-reveal>Appointments</p>
         <h2 class="booking__title" id="booking-title" data-split>
           <span class="line"><span class="line__inner">Ready for your</span></span>
           <span class="line"><span class="line__inner">next <em>transformation?</em></span></span>
@@ -625,11 +614,10 @@
     <section class="contact section" id="contact" aria-labelledby="contact-title">
       <div class="container contact__grid">
         <div class="contact__info">
-          <p class="eyebrow eyebrow--dark" data-reveal><span class="eyebrow__line"></span> 07 — Visit Us</p>
+          <p class="eyebrow eyebrow--dark" data-reveal>Visit the salon</p>
           <h2 class="display" id="contact-title" data-split>
-            <span class="line"><span class="line__inner">Find your</span></span>
-            <span class="line line--indent"><span class="line__inner"><em>glow</em> in</span></span>
-            <span class="line"><span class="line__inner">Janakpuri.</span></span>
+            <span class="line"><span class="line__inner">Find your <em>glow</em></span></span>
+            <span class="line"><span class="line__inner">in Janakpuri.</span></span>
           </h2>
 
           <dl class="contact__list" data-reveal>
@@ -645,7 +633,7 @@
               <dd><a class="contact__big" href="tel:+917042807643" data-tel>+91 70428 07643</a></dd>
             </div>
             <div class="contact__row">
-              <dt><svg aria-hidden="true"><use href="#i-sparkle"/></svg> Timings</dt>
+              <dt><svg aria-hidden="true"><use href="#i-clock"/></svg> Timings</dt>
               <dd>Please call or message us on WhatsApp to confirm today’s opening hours and availability.</dd>
             </div>
           </dl>
@@ -682,13 +670,13 @@
   <footer class="footer">
     <div class="footer__marquee" data-marquee data-speed="40" aria-hidden="true">
       <div class="marquee__track">
-        <div class="marquee__group"><span>Let your glow speak</span><svg class="marquee__sep"><use href="#i-sparkle"/></svg><span><em>Let your glow speak</em></span><svg class="marquee__sep"><use href="#i-sparkle"/></svg></div>
+        <div class="marquee__group"><span>Let your glow speak</span><i class="marquee__dot" aria-hidden="true"></i><span><em>Let your glow speak</em></span><i class="marquee__dot" aria-hidden="true"></i></div>
       </div>
     </div>
 
     <div class="container footer__grid">
       <div class="footer__brand">
-        <a class="wordmark wordmark--lg" href="#home" aria-label="The Glow Hub — back to top">
+        <a class="wordmark wordmark--lg" href="#home" aria-label="The Glow Hub, back to top">
           <span class="wordmark__the">The</span>
           <span class="wordmark__main">Glow Hub</span>
           <span class="wordmark__sub">Luxury Unisex Salon</span>
